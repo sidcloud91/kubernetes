@@ -1,0 +1,130 @@
+# VS Code
+.vscode/
+*.code-workspace
+
+# Operating System
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Windows
+Desktop.ini
+$RECYCLE.BIN/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.swp
+*.swo
+*~
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Kubernetes local files
+kubeconfig
+*.kubeconfig
+kind-config.yaml.bak
+
+# Helm
+charts/*.tgz
+
+# Local development
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# IDE
+*.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Local secrets and sensitive data
+secrets/
+*.key
+*.crt
+*.p12
+*.pem
+id_rsa*
+id_ecdsa*
+id_ed25519*
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Personal notes (keep learning notes in README files instead)
+personal-notes.md
+my-notes.md
+scratch.md
+
+# Local cluster data
+kind-cluster-*
+minikube-*
+
+# Docker
+.dockerignore
+
+# Terraform (if used for infrastructure)
+*.tfstate
+*.tfstate.*
+.terraform/
+*.tfvars
+
+# Local development overrides
+docker-compose.override.yml
+values-local.yaml
+local-config.yaml
+
+# Build outputs
+dist/
+build/
+target/
+
+# Package manager lock files (keep for reproducibility)
+# Uncomment if you don't want to track these:
+# package-lock.json
+# yarn.lock
+# Pipfile.lock
+
+# ArgoCD local configs
+argocd-local-config.yaml
+
+# Local monitoring data
+prometheus-data/
+grafana-data/
+
+# Test results
+test-results/
+coverage/
+
+# Local scripts (if personal)
+my-scripts/
+personal-scripts/
